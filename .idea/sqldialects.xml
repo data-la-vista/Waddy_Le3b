@@ -4,6 +4,7 @@
     <file url="file://$PROJECT_DIR$/01_schema.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/02_seed.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/customers_who_stoped.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/net_profit.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/offer_performance.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/pack_vs_single_revenue.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/top_stadiums.sql" dialect="MySQL" />
