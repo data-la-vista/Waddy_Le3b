@@ -3,5 +3,7 @@
   <component name="DataSourcePerFileMappings">
     <file url="file://$PROJECT_DIR$/01_schema.sql" value="4da61bc0-5084-4dec-87af-737a7b837d6e" />
     <file url="file://$PROJECT_DIR$/02_seed.sql" value="4da61bc0-5084-4dec-87af-737a7b837d6e" />
+    <file url="file://$PROJECT_DIR$/customers_who_stoped.sql" value="4da61bc0-5084-4dec-87af-737a7b837d6e" />
+    <file url="file://$PROJECT_DIR$/pack_vs_single_revenue.sql" value="4da61bc0-5084-4dec-87af-737a7b837d6e" />
   </component>
 </project>
